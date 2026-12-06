@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rushikesh Sontakke｜AI 系統串接工程師</title>
+  <meta name="description" content="Rushikesh Sontakke 的個人網站：AI 系統串接工程師，國立清華大學電機資訊學士。作品、經歷、技能、Innora AI 命盤與聯絡方式。">
+  <meta name="theme-color" content="#16202E">
+
+  <!-- Link previews (LINE, Slack, Messenger, LinkedIn) -->
+  <link rel="canonical" href="https://rushikesh-sontakke.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://rushikesh-sontakke.github.io/">
+  <meta property="og:title" content="Rushikesh Sontakke｜AI 系統串接工程師">
+  <meta property="og:description" content="把 AI 模型接上真實世界的系統。10 個公開專案、經歷、技能與 Innora AI 命盤：玄鐵機匠。">
+  <meta property="og:image" content="https://rushikesh-sontakke.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-ui="skip">跳到主要內容</a>
+
+  <!-- Site header: brand, section navigation, language, share -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span><span>Rushikesh Sontakke</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="#projects" data-nav="projects">作品</a>
+        <a href="#experience" data-nav="experience">經歷</a>
+        <a href="#skills" data-nav="skills">技能</a>
+        <a href="#chart" data-nav="chart">AI 命盤</a>
+        <a href="#contact" data-nav="contact">聯絡</a>
+      </nav>
+      <div class="header-tools">
+        <button class="lang" id="lang" type="button">EN</button>
+        <button class="btn btn-primary btn-sm" id="btn-share-top" type="button">分享</button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-bars" aria-hidden="true"></span><span class="sr-only" data-ui="menu">選單</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: who I am, plus the business card -->
+    <section class="hero" id="hero">
+      <div class="hero-text" id="hero-text"></div>
+      <div class="hero-card">
+        <div class="card-stage">
+          <div class="card" id="card">
+            <section class="face front" id="card-front"></section>
+            <section class="face back" id="card-back"></section>
+          </div>
+        </div>
+        <p class="card-hint" id="card-hint"></p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects"></section>
+    <section class="section wrap" id="experience"></section>
+    <section class="section wrap" id="skills"></section>
+    <section class="chart-band" id="chart"></section>
+    <section class="section wrap" id="contact"></section>
+  </main>
+
+  <footer class="footer wrap" id="footer"></footer>
+
+  <dialog id="qr-dialog" aria-labelledby="qr-title">
+    <h2 id="qr-title" class="qr-title"></h2>
+    <div class="qr-box" id="qr-box"></div>
+    <p class="qr-url" id="qr-url"></p>
+    <form method="dialog"><button class="btn" id="qr-close" type="submit"></button></form>
+  </dialog>
+
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
