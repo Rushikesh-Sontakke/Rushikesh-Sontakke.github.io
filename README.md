@@ -1,6 +1,6 @@
 # Rushikesh Sontakke: personal website
 
-**Live:** https://rushikesh-sontakke.github.io/
+**Live:** https://rushikesh-sontakke.github.io/innora-ai-card/
 
 My personal website and digital business card, made for the Innora AI seed project. It covers my projects, experience, skills and my Innora AI 命盤 (destiny chart) result: 玄鐵機匠. It is bilingual (Traditional Chinese and English).
 
